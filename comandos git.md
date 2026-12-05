@@ -53,3 +53,8 @@ git push
 ```
 git push --set-upstream origin <nome da branch>
 ```
+
+# Clonar repositório
+```
+git clone <link>
+```
