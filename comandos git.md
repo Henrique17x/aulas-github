@@ -78,3 +78,7 @@ git branch <nome da branch>
 ```
 git checkout <nome da branch>
 ```
+# junta branches
+```
+git merge branches <nome branch>
+```
